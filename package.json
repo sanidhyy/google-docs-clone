@@ -70,7 +70,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9.39.5",
     "eslint-config-next": "15.5.28",
-    "eslint-config-prettier": "^10.0.1",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "mprocs": "^0.9.6",
     "postcss": "^8",
