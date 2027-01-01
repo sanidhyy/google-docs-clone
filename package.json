@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@clerk/nextjs": "^7.10.4",
-    "@floating-ui/dom": "^1.8.0",
+    "@floating-ui/dom": "^1.8.1",
     "@liveblocks/client": "^3.25.1",
     "@liveblocks/node": "^3.25.1",
     "@liveblocks/react": "^3.25.1",
